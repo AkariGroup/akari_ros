@@ -20,7 +20,7 @@ class ServoClient(Node):  # type: ignore
             not self.cli_pos.wait_for_service(timeout_sec=1.0)
             and self.cli_vel.wait_for_service(timeout_sec=1.0)
             and self.cli_acc.wait_for_service(timeout_sec=1.0)
-            and self.cli_enabled.wait_for_service(timeout_sec=1.0)
+            and self.cli_enable.wait_for_service(timeout_sec=1.0)
         ):
             self.get_logger().info("service not available, waiting again...")
 

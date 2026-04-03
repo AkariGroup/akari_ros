@@ -16,7 +16,6 @@ find_package(ament_cmake_python REQUIRED)
 # ADD dependencies
 find_package(geometry_msgs REQUIRED)
 find_package(std_msgs REQUIRED)
-find_package(rclpy REQUIRED)
 find_package(rosidl_default_generators REQUIRED)
 #find_package(py_m5serial REQUIRED)
 set(srv_files
